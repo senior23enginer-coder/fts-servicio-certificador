@@ -21,4 +21,18 @@ mvn jetty:run
 
     to: [http://localhost:8080/](http://localhost:8080/)
 
+## Ficha del proyecto
 
+Servicio certificador Java con código Maven, SQL y paquetes históricos de distribución.
+
+### Contenido
+
+- [release](./release), [src](./src), [scripts](./scripts), [pom.xml](./pom.xml).
+
+### Uso
+
+Revisa [pom.xml](./pom.xml) para consultar la versión de Java, las dependencias y los módulos Maven. Configura los servicios externos por separado.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/fts-servicio-certificador)
